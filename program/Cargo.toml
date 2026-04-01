@@ -1,0 +1,23 @@
+[package]
+name = "program"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = { version = "0.14.0", features = ["tokio", "image", "wgpu", "advanced"] }
+#tracing-subscriber = "0.3.23"
+#directories = "6.0.0"
+#tokio = "1.50.0"
+#serde_json = "1.0.149"
+#web-sys = "0.3.91"
+#serde = { version = "1.0.228", features = ["derive"] }
+#uuid = { version = "1.22.0", features = ["v4"] }
+#ocrs = { path = "../ocrs/ocrs" }
+ocrs-cli = { path = "../ocrs/ocrs-cli" }
+regex = "1.12.3"
+tokio = { version = "1.50.0", features = ["rt", "rt-multi-thread", "macros"] }
+tokio-macros = "2.6.1"
+dirs = "6.0.0"
+iced_aw = "0.13.1"
+iced_widget = "0.14.2"
+#image = "0.25.10"

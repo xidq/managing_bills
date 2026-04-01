@@ -1,0 +1,28 @@
+#[package]
+#name = "zarzadzanie_rachunkami"
+#version = "0.1.0"
+#edition = "2024"
+
+#[workspace]
+#members = ["ocrs"]
+
+[workspace]
+resolver = "2"
+members = [
+    "ocrs/ocrs",
+    "ocrs/ocrs-cli", "program",
+
+]
+
+[workspace.dependencies]
+rten = { version = "0.24.0", default-features = false, features = ["rten_format"] }
+rten-imageproc = { version = "0.24.0" }
+rten-tensor = { version = "0.24.0" }
+
+
+#[dependencies]
+#iced = "0.14.0"
+#serde = { version = "1.0.228", features = ["derive"] }
+#serde_json = "1.0.149"
+#image = "0.25.10"
+
